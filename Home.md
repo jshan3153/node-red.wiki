@@ -19,5 +19,13 @@ Welcome to the node-red wiki!
 ![image](https://github.com/user-attachments/assets/7e97b9e1-40d4-4ff2-880d-344d5d02d023)
 
 ### 4. node-red 입력하면 실행된다. 
+
 ## [시리얼포트 및 대시보드 설치]
 ### 1. 메뉴->팔렛트 관리 -> 설치가능 노드 에서 node-red-serialport 와 node-red-dashboard를 선택하여 설치
+![image](https://github.com/user-attachments/assets/9cefa8fa-b5d5-4b93-be4b-42d8caf5c5e8)
+### 2. 시리얼 입력과 게이지 예시 
+![image](https://github.com/user-attachments/assets/21495f2b-9b7e-4564-ada2-8392b6442d6d)
+
+### 3. 네트워크에서 serialin 선택 -> 속성창에서 보레이트 및 입력에 대한 설정(예를 들어, \n입력 다음으로 데이터를 처리 또는 타임아웃 시간 이후 데이터 처리)
+### 4. 대시보드에서 gauge 선택 -> 대시보드 창에서 그룹을 생성 -> 게이지 속성창에서 생성된 그룹으로 지정
+### 5. 배포 후 주소로 접속 
