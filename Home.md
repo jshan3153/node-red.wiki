@@ -1,6 +1,6 @@
 Welcome to the node-red wiki!
 # node-red 설치
-## < 로컬 설치 단계 >
+## [ 로컬 설치 단계 ]
 ### 1.https://nodered.org/docs/getting-started/local 에서  prerequisites에 나와 있는 supported version of Node.js (https://nodered.org/docs/faq/node-versions) 해당 링크로 따라 가서 설치하고자 하는 버전을 확인한다. 
 ### 2. Installing Node.js 에서 provides guides 링크로 가면 설치하는 명령어가 나와 있는데, 윈도우 파워셀에서 순대대로 입력한다.
 
@@ -19,3 +19,5 @@ Welcome to the node-red wiki!
 ![image](https://github.com/user-attachments/assets/7e97b9e1-40d4-4ff2-880d-344d5d02d023)
 
 ### 4. node-red 입력하면 실행된다. 
+## [시리얼포트 및 대시보드 설치]
+### 1. 메뉴->팔렛트 관리 -> 설치가능 노드 에서 node-red-serialport 와 node-red-dashboard를 선택하여 설치
