@@ -67,7 +67,10 @@
 
 ## Step 7: Update Node-RED
 ### To keep Node-RED up to date, you can periodically run:
-
+### 1. Update Node-RED:
 ### bash
 ### sudo npm update -g node-red
+### 2. Restart Node-RED:
+### node-red-stop
+### node-red-start
 
