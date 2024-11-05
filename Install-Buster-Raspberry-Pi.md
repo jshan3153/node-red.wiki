@@ -17,7 +17,7 @@
 ### Run this command to install Node.js 14.x (if you prefer another version, you can adjust the URL for 16.x or another version):
 
 ### bash
-### curl -sL https://deb.nodesource.com/setup_14.x | sudo -E bash -
+### curl -sL https://deb.nodesource.com/setup_18.x | sudo -E bash -
 
 ### 2. After the script finishes, install Node.js with the following command:
 
